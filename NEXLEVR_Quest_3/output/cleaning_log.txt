@@ -1,0 +1,28 @@
+QUEST 3 - DATA CLEANING LOG
+1. Loaded the original dataset containing 103 records and 11 columns.
+2. Removed extra spaces from column names.
+3. Checked missing values and identified data quality issues.
+4. Removed 1 exact duplicate row.
+5. Cleaned text columns by removing unnecessary spaces.
+6. Standardized category names and corrected capitalization.
+7. Standardized date formats to YYYY-MM-DD.
+8. Converted Quantity and Price columns into numeric formats.
+9. Converted invalid numeric entries into missing values where they could not be corrected reliably.
+10. Filled 8 missing Category values using product-based patterns.
+11. Removed 2 repeated order records.
+12. Recalculated Total values using Quantity multiplied by Price where possible.
+13. Performed final validation and confirmed that no duplicate rows remained.
+14. Exported the cleaned dataset and data quality report.
+
+FINAL DATA QUALITY SUMMARY
+Original records: 103
+Final records: 100
+Exact duplicate rows removed: 1
+Repeated order records removed: 2
+Remaining missing dates: 1
+Remaining missing quantities: 8
+Remaining missing prices: 8
+Remaining missing totals: 15
+Remaining duplicate rows: 0
+
+Note: Some missing and invalid values could not be reliably corrected and were retained for further review.
